@@ -8,5 +8,5 @@ Here are the default triggers:
 |JoystickButtonPressTrigger  |Triggered when a button is pressed                              |
 |JoystickButtonReleaseTrigger|Triggered when a button is released                             |
 |JoystickAxisTrigger         |Triggered when an axis is above a threshhold (default 0.5)      |
-|JoystickDPadPressTrigger    |Triggered when a POV is pressed                                 |
-|JoystickDPadReleaseTrigger  |Triggered when a POV is released                                |
+|JoystickDPadPressTrigger    |Triggered when a DPad is pressed                                 |
+|JoystickDPadReleaseTrigger  |Triggered when a DPad is released                                |
